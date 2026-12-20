@@ -120,13 +120,12 @@ server: uvicorn
 content-type: application/json
 content-length: 175
 
-{"jsonrpc":"2.0","id":4,"result":{"content":[{"text":"Клуб не найден","type":"text"}],"isError":false,"structuredContent":{"result":"Клуб не найден"}}}
-
-а тут не получили 
 
 '{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"lookup_club_room","arguments":{"club_id":"ORBIT"}}}' | curl.exe -i
 
-и тут не получили ww
+{"jsonrpc":"2.0","id":4,"result":{"content":[{"text":"Клуб не найден","type":"text"}],"isError":false,"structuredContent":{"result":"Клуб не найден"}}}
+
+а тут не получили ww
 
 8 - запустили мсп в докрере на моем пк 
 

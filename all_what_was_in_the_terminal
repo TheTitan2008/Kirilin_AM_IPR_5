@@ -82,6 +82,15 @@ content-length: 175
 
 {"jsonrpc":"2.0","id":4,"result":{"content":[{"text":"Клуб не найден","type":"text"}],"isError":false,"structuredContent":{"result":"Клуб не найден"}}}
 
+PS D:\ICPC_dep\hw5_mcp\starter> '{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"lookup_club_room","arguments":{"club_id":"ORBIT"}}}' | curl.exe -i $url @headers --data-binary "@-"
+HTTP/1.1 200 OK
+date: Sun, 20 Dec 2026 10:55:53 GMT
+server: uvicorn
+content-type: application/json
+content-length: 175
+
+{"jsonrpc":"2.0","id":4,"result":{"content":[{"text":"Клуб не найден","type":"text"}],"isError":false,"structuredContent":{"result":"Клуб не найден"}}}
+
 C:\Users\aleks>cd /d D:\ICPC_dep\hw5_mcp\starter
 
 D:\ICPC_dep\hw5_mcp\starter>docker build -t club-server .
